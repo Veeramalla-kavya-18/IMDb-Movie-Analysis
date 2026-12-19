@@ -38,7 +38,7 @@ Explores relationships between revenue, ratings, Metascores, and other movie per
 
 ## 📷 Dashboard Screenshots
 
-Screenshots of all four dashboard pages are available in the 'Screenshots' folder.
+The Screenshots folder contains visual previews of all four dashboard pages.
 
 ## 📁 Project Structure
 
@@ -71,3 +71,9 @@ IMDb-Movie-Analysis/
 **Kavya**
 
 Aspiring Data Analyst | Python | SQL | Power BI
+
+## 🔗 LinkedIn Project Post
+
+Check out my project presentation and dashboard walkthrough on LinkedIn:
+
+[View IMDb Movie Analysis Project on LinkedIn](https://lnkd.in/p/d8c5MpyZ)
